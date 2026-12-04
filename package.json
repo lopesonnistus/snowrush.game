@@ -1,0 +1,23 @@
+{
+  "name": "snowrush",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SNOWRUSH - endless arcade snowboarding with smartphone motion controls",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "esbuild public/src/main.js --bundle --format=esm --outfile=public/app.bundle.js --minify",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "three": "^0.172.0",
+    "qrcode": "^1.5.4",
+    "esbuild": "^0.24.2"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  },
+  "engines": { "node": ">=18" }
+}
